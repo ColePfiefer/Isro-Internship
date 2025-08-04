@@ -1,3 +1,5 @@
+# Project Overview
+- https://excalidraw.com/#json=J4uqBXflDGd1QnI-cIKwS,gMXsJc3EINo0IpH4iw6dcw
 # Implementation Plan: Multi-Layer Docking Vision System
 
 ## **Enhanced Multi-Layer Architecture**
@@ -469,3 +471,4 @@ Final Output: Coordinates, Vectors, Matrices, Positions
 ```
 
 This comprehensive approach leverages **every available technology** while maintaining the robustness and redundancy required for critical ISS docking operations. Each layer provides unique strengths, and the intelligent aggregation ensures optimal performance across all conditions.
+
