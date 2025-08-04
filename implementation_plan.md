@@ -1,4 +1,4 @@
-# Project Overview
+# Project Overview: 
 - https://excalidraw.com/#json=J4uqBXflDGd1QnI-cIKwS,gMXsJc3EINo0IpH4iw6dcw
 # Implementation Plan: Multi-Layer Docking Vision System
 
@@ -48,6 +48,89 @@ numpy>=1.21.0
 scipy>=1.8.0
 sympy>=1.10.0
 ```
+--- 
+# Docking Vision System - Multi-Layer Architecture
+═══════════════════════════════════════════════════════
+
+                    ┌─────────────────┐
+                    │   Input Image   │
+                    │  (Target/Test)  │
+                    └─────────┬───────┘
+                              │
+                    ┌─────────▼───────┐
+                    │  Image Loader   │
+                    │  & Preprocessor │
+                    └─────────┬───────┘
+                              │
+              ┌───────────────┼───────────────┐
+              │               │               │
+              ▼               ▼               ▼
+    ┌─────────────────┐ ┌─────────────┐ ┌─────────────┐
+    │   LAYER 1       │ │   LAYER 2   │ │   LAYER 3   │
+    │ Traditional CV  │ │Deep Learning│ │Feature-Based│
+    │                 │ │             │ │             │
+    │┌───────────────┐│ │┌───────────┐│ │┌───────────┐│
+    ││ Gradient      ││ ││Custom YOLO││ ││SIFT/ORB   ││
+    ││ Manipulation  ││ ││Detection  ││ ││Detection  ││
+    │└───────────────┘│ │└───────────┘│ │└───────────┘│
+    │┌───────────────┐│ │┌───────────┐│ │┌───────────┐│
+    ││ Contour       ││ ││CNN Circle ││ ││SuperPoint ││
+    ││ Analysis      ││ ││Classifier ││ ││Features   ││
+    │└───────────────┘│ │└───────────┘│ │└───────────┘│
+    │┌───────────────┐│ │┌───────────┐│ │┌───────────┐│
+    ││ Circle        ││ ││Vision     ││ ││SDK        ││
+    ││ Detection     ││ ││Transformer││ ││Integration││
+    │└───────────────┘│ │└───────────┘│ │└───────────┘│
+    │┌───────────────┐│ │             │ │             │
+    ││ Line          ││ │             │ │             │
+    ││ Detection     ││ │             │ │             │
+    │└───────────────┘│ │             │ │             │
+    └─────────┬───────┘ └──────┬──────┘ └──────┬──────┘
+              │                │               │
+              └────────────────┼───────────────┘
+                               │
+                    ┌──────────▼──────────┐
+                    │     LAYER 4         │
+                    │ Intelligent         │
+                    │ Aggregation         │
+                    │                     │
+                    │ ┌─────────────────┐ │
+                    │ │ Confidence      │ │
+                    │ │ Weighting       │ │
+                    │ └─────────────────┘ │
+                    │ ┌─────────────────┐ │
+                    │ │ Geometric       │ │
+                    │ │ Consistency     │ │
+                    │ └─────────────────┘ │
+                    │ ┌─────────────────┐ │
+                    │ │ Neural Fusion   │ │
+                    │ │ Network         │ │
+                    │ └─────────────────┘ │
+                    │ ┌─────────────────┐ │
+                    │ │ Result          │ │
+                    │ │ Validation      │ │
+                    │ └─────────────────┘ │
+                    └──────────┬──────────┘
+                               │
+                    ┌──────────▼──────────┐
+                    │   Final Output      │
+                    │                     │
+                    │ • Pattern Count     │
+                    │ • Circle Centers    │
+                    │ • Circle Radii      │
+                    │ • Line Coordinates  │
+                    │ • Transformation    │
+                    │   Matrices          │
+                    │ • Confidence        │
+                    │   Scores            │
+                    └─────────────────────┘
+
+Processing Flow:
+══════════════
+1. Image Input → Preprocessing
+2. Parallel Processing through Layers 1-3
+3. Layer 4 aggregates and validates results
+4. Output structured geometric parameters
 
 ## **Stage 1: Multi-Layer Implementation Strategy**
 
@@ -75,7 +158,7 @@ class TraditionalCVLayer:
             'layer_id': 1
         }
 ```
-
+![alt text](image.png)
 ### **Section 1.2: Layer 2 - Deep Learning Detection**
 
 #### **Sub-layer 2.1: Custom YOLO Model for Pattern Detection**
@@ -471,4 +554,3 @@ Final Output: Coordinates, Vectors, Matrices, Positions
 ```
 
 This comprehensive approach leverages **every available technology** while maintaining the robustness and redundancy required for critical ISS docking operations. Each layer provides unique strengths, and the intelligent aggregation ensures optimal performance across all conditions.
-
