@@ -1,0 +1,36 @@
+2025-08-04 16:03:29,792 - __main__ - INFO - Successfully loaded image: (1024, 1280, 3)
+2025-08-04 16:03:29,932 - src.layers.layer1_traditional.traditional_layer - INFO - Selected combined_enhanced for Layer 1 processing
+2025-08-04 16:03:30,080 - src.layers.layer1_traditional.gradient_processor - INFO - No inversion needed. Image mean: 227.32
+2025-08-04 16:03:30,103 - src.layers.layer1_traditional.traditional_layer - ERROR - Error in Layer 1 processing: only length-1 arrays can be converted to Python scalars
+2025-08-04 16:11:56,109 - __main__ - INFO - Successfully loaded image: (1024, 1280, 3)
+2025-08-04 16:11:56,202 - src.layers.layer1_traditional.traditional_layer - INFO - Selected combined_enhanced for Layer 1 processing
+2025-08-04 16:11:56,296 - src.layers.layer1_traditional.traditional_layer - ERROR - Error in Layer 1 processing: only length-1 arrays can be converted to Python scalars
+2025-08-04 16:21:00,331 - __main__ - INFO - Successfully loaded image: (1024, 1280, 3)
+2025-08-04 16:21:00,465 - src.layers.layer1_traditional.traditional_layer - ERROR - Error in Layer 1 processing: name 'cv2' is not defined
+2025-08-04 16:27:32,877 - __main__ - INFO - Successfully loaded image: (1024, 1280, 3)
+2025-08-04 16:27:32,972 - src.layers.layer1_traditional.traditional_layer - INFO - Applied binary inverse thresholding for circle detection
+2025-08-04 16:27:32,972 - src.layers.layer1_traditional.traditional_layer - INFO - Selected binary inverse thresholded image for Layer 1 processing
+2025-08-04 16:27:32,973 - src.layers.layer1_traditional.contour_analyzer - INFO - Found 8 contours, filtered to 8
+2025-08-04 16:27:32,977 - src.layers.layer1_traditional.traditional_layer - INFO - Found 8 valid contours
+2025-08-04 16:27:32,981 - src.layers.layer1_traditional.circle_detector - INFO - Detected 4 potential circles, validated 4
+2025-08-04 16:27:33,007 - src.layers.layer1_traditional.line_detector - INFO - Detected 11 line segments, clustered to 10 lines
+2025-08-04 16:27:33,008 - src.layers.layer1_traditional.traditional_layer - INFO - Layer 1 processing completed in 0.040s
+2025-08-04 16:27:33,009 - src.layers.layer1_traditional.traditional_layer - INFO - Detected: 4 circles, 10 lines
+2025-08-04 16:34:28,443 - __main__ - INFO - Successfully loaded image: (1024, 1280, 3)
+2025-08-04 16:34:28,540 - src.layers.layer1_traditional.traditional_layer - INFO - Applied binary inverse thresholding for circle detection
+2025-08-04 16:34:28,541 - src.layers.layer1_traditional.traditional_layer - INFO - Selected binary inverse thresholded image for Layer 1 processing
+2025-08-04 16:34:28,546 - src.layers.layer1_traditional.contour_analyzer - INFO - Found 8 contours, filtered to 8
+2025-08-04 16:34:28,548 - src.layers.layer1_traditional.traditional_layer - INFO - Found 8 valid contours
+2025-08-04 16:34:28,552 - src.layers.layer1_traditional.circle_detector - INFO - Detected 4 potential circles, validated 4
+2025-08-04 16:34:28,581 - src.layers.layer1_traditional.line_detector - INFO - Detected 11 line segments, clustered to 10 lines
+2025-08-04 16:34:28,581 - src.layers.layer1_traditional.traditional_layer - INFO - Layer 1 processing completed in 0.047s
+2025-08-04 16:34:28,581 - src.layers.layer1_traditional.traditional_layer - INFO - Detected: 4 circles, 10 lines
+2025-08-04 16:37:31,871 - __main__ - INFO - Successfully loaded image: (1024, 1280, 3)
+2025-08-04 16:37:31,959 - src.layers.layer1_traditional.traditional_layer - INFO - Applied binary inverse thresholding for circle detection
+2025-08-04 16:37:31,960 - src.layers.layer1_traditional.traditional_layer - INFO - Selected binary inverse thresholded image for Layer 1 processing
+2025-08-04 16:37:31,962 - src.layers.layer1_traditional.contour_analyzer - INFO - Found 8 contours, filtered to 8
+2025-08-04 16:37:31,965 - src.layers.layer1_traditional.traditional_layer - INFO - Found 8 valid contours
+2025-08-04 16:37:31,969 - src.layers.layer1_traditional.circle_detector - INFO - Detected 4 potential circles, validated 4
+2025-08-04 16:37:31,990 - src.layers.layer1_traditional.line_detector - INFO - Detected 11 line segments, clustered to 10 lines
+2025-08-04 16:37:31,990 - src.layers.layer1_traditional.traditional_layer - INFO - Layer 1 processing completed in 0.034s
+2025-08-04 16:37:31,990 - src.layers.layer1_traditional.traditional_layer - INFO - Detected: 4 circles, 10 lines
